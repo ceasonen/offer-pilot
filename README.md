@@ -1,5 +1,8 @@
 # 🎯 OfferPilot
 
+[Live project page](https://ceasonen.github.io/offer-pilot/) · [Standalone showcase source](docs/showcase/)
+
+
 AI 大厂面试官：模拟阿里 / 字节 / 腾讯 / 美团真实技术面试。  
 输入岗位配置 -> AI 面试官追问 -> 实时评分 -> 生成面试报告。
 

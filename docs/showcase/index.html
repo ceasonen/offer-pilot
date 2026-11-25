@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<!-- Adapted from Hyperspace by HTML5 UP, CC BY 3.0. -->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="OfferPilot is an AI interview practice project with adaptive follow-ups and structured feedback.">
+  <title>OfferPilot · Technical interview practice</title>
+  <link rel="stylesheet" href="./assets/vendor/hyperspace/main.css">
+  <link rel="stylesheet" href="./assets/css/project-templates.css?v=projects-2">
+</head>
+<body data-project="offer-pilot">
+  <section id="sidebar">
+    <div class="inner">
+      <nav aria-label="Page sections"><ul>
+        <li><a href="#intro">OfferPilot</a></li>
+        <li><a href="#session">Example session</a></li>
+        <li><a href="#workflow">Workflow</a></li>
+        <li><a href="#runtime">Run locally</a></li>
+      </ul></nav>
+    </div>
+  </section>
+  <main id="wrapper">
+    <section id="intro" class="wrapper style1 fullscreen">
+      <div class="inner">
+        <h1>OfferPilot</h1>
+        <p>Practice with an AI interviewer, answer follow-up questions, and review a scored report.</p>
+        <ul class="actions">
+          <li><a class="button primary" href="#session">Example session</a></li>
+          <li><a class="button" href="https://github.com/ceasonen/offer-pilot">Source code</a></li>
+        </ul>
+      </div>
+    </section>
+    <section id="session" class="wrapper style2 spotlights">
+      <section><div class="content"><div class="inner">
+        <h2>Example session</h2>
+        <dl class="interview-transcript">
+          <dt>Interviewer</dt><dd>How would you keep an API responsive when a downstream service slows down?</dd>
+          <dt>Candidate</dt><dd>I’d put a timeout on the request, limit retries, and use a circuit breaker to prevent cascading failures.</dd>
+          <dt>Follow-up</dt><dd>What metrics and thresholds would let you reopen traffic to the downstream service?</dd>
+        </dl>
+      </div></div></section>
+    </section>
+    <section id="workflow" class="wrapper style3">
+      <div class="inner">
+        <h2>Practice and review</h2>
+        <div class="features">
+          <section><h3>Set the context</h3><p>Choose a role, seniority, company and interview round. Add résumé context if useful.</p></section>
+          <section><h3>Work through follow-ups</h3><p>Continue answering as the interviewer probes design decisions and trade-offs.</p></section>
+          <section><h3>Inspect your report</h3><p>Review question-level feedback and the overall assessment after the session.</p></section>
+          <section><h3>Keep your practice history</h3><p>Revisit saved sessions and export a report as PDF.</p></section>
+        </div>
+      </div>
+    </section>
+    <section id="runtime" class="wrapper style1">
+      <div class="inner">
+        <h2>Run a live interview</h2>
+        <p>Start the Next.js server and select a model provider in Settings. The setup guide covers the server routes that power questions and feedback.</p>
+        <ul class="actions"><li><a class="button" href="https://github.com/ceasonen/offer-pilot#readme">Open the setup guide</a></li></ul>
+      </div>
+    </section>
+  </main>
+  <footer id="footer" class="wrapper style1-alt">
+    <div class="inner"><ul class="menu">
+      <li><a href="https://ceasonen.github.io/#projects">Cheng Chen</a></li>
+      <li>Adapted from <a href="https://html5up.net/hyperspace">Hyperspace by HTML5 UP</a> under <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a></li>
+    </ul></div>
+  </footer>
+</body>
+</html>
