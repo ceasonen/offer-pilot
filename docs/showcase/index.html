@@ -7,7 +7,7 @@
   <meta name="description" content="OfferPilot is an AI interview practice project with adaptive follow-ups and structured feedback.">
   <title>OfferPilot · Technical interview practice</title>
   <link rel="stylesheet" href="./assets/vendor/hyperspace/main.css">
-  <link rel="stylesheet" href="./assets/css/project-templates.css?v=projects-2">
+  <link rel="stylesheet" href="./assets/css/project-templates.css?v=interactive-3">
 </head>
 <body data-project="offer-pilot">
   <section id="sidebar">
@@ -23,12 +23,32 @@
   <main id="wrapper">
     <section id="intro" class="wrapper style1 fullscreen">
       <div class="inner">
-        <h1>OfferPilot</h1>
+        <div class="hands"><div><h1>OfferPilot</h1>
         <p>Practice with an AI interviewer, answer follow-up questions, and review a scored report.</p>
         <ul class="actions">
           <li><a class="button primary" href="#session">Example session</a></li>
-          <li><a class="button" href="https://github.com/ceasonen/offer-pilot">Source code</a></li>
-        </ul>
+          <li><a class="button" href="https://github.com/ceasonen/offer-pilot">☆ GitHub</a></li>
+        </ul></div>
+<section class="tryout" aria-label="Interview practice">
+  <small>Warm-up · Think out loud</small>
+  <output>What happens if two clients book the same seat at once?</output>
+  <details><summary>Reveal follow-up</summary><div>Where would you enforce uniqueness if the clients hit different servers?</div></details>
+  <button id="next-question">Another question →</button>
+</section>
+<script>
+const prompts = [
+  ['What happens if two clients book the same seat at once?', 'Where would you enforce uniqueness if the clients hit different servers?'],
+  ['How would you test a new ranking model offline?', 'What would you monitor after launch to detect a feedback loop?'],
+  ['An API is fast on average but users complain. What do you check?', 'How would you isolate a slow dependency in the tail?']
+];
+let current = 0;
+document.querySelector('#next-question').onclick = () => {
+  current = (current+1) % prompts.length;
+  document.querySelector('.tryout details').open = false;
+  document.querySelector('.tryout output').textContent = prompts[current][0];
+  document.querySelector('.tryout details div').textContent = prompts[current][1];
+};
+</script></div>
       </div>
     </section>
     <section id="session" class="wrapper style2 spotlights">
